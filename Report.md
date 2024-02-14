@@ -21,7 +21,6 @@ This is a bullet points
 ![UNLV-186_0](https://github.com/kimseokje/uav_workshop/assets/160056540/5cc72a37-739e-495b-8968-c9de18f2f9ef)
 
 
-```
-pyhton
+```pythton
 print("hello")
 ```
